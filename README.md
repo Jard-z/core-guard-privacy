@@ -1,4 +1,4 @@
-# Core Guard — Privacy Policy
+# Sparkhold — Privacy Policy
 
 Published with GitHub Pages: https://jard-z.github.io/core-guard-privacy/
 
