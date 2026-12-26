@@ -9,142 +9,285 @@
   h1 { font-size: 1.8em; margin-bottom: 0.2em; }
   h2 { font-size: 1.25em; margin-top: 1.8em; }
   table { border-collapse: collapse; width: 100%; font-size: 0.95em; }
-  th, td { border: 1px solid #d0d7de; padding: 6px 8px; text-align: left; vertical-align: top; }
+  th, td { border: 1px solid #d0d7de; padding: 6px 8px; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
   th { background: #f3f5f7; }
   .muted { color: #57606a; }
   nav a { margin-right: 12px; }
+  .muted + p { margin-top: 1.2em; }
   hr { margin: 48px 0; border: 0; border-top: 1px solid #d0d7de; }
 </style>
 </head>
 <body>
-<nav><a href="#en">English</a><a href="#uk">Українська</a></nav>
+<nav><a href="#en">English</a><a href="#uk">Українська</a><a href="#es">Español</a><a href="#pt">Português</a></nav>
 
-<section id="en">
+<section id="en" lang="en">
 <h1>Sparkhold — Privacy Policy</h1>
-<p class="muted">Effective date: 16 December 2026 · Developer: Jard777 GAME · Contact: <a href="mailto:vitalii0595@gmail.com">vitalii0595@gmail.com</a></p>
-
-<p>This policy explains what data the mobile game <b>Sparkhold</b> (Android package <code>com.coreguard.game</code>, "the App") and the third-party services it uses collect, why, and what choices you have. The App is developed by Jard777 GAME ("we", "us").</p>
+<p class="muted">Effective date: 26 December 2026 · Developer: Jard777 GAME · Contact: <a href="mailto:jard777.game@gmail.com">jard777.game@gmail.com</a></p>
+<p>This policy explains what data the mobile game <b>Sparkhold</b> (Android package <code>com.coreguard.game</code>, "the App") and the Google services it uses collect, why, who receives it, and what choices you have. The App is developed by Jard777 GAME ("we", "us").</p>
 
 <h2>1. Short version</h2>
 <ul>
-  <li>The App has no accounts of its own (only optional Google Play Games sign-in, handled by Google). We do not ask for your name, email, phone number, contacts, photos or precise location.</li>
-  <li>Your game progress (records, crystals, upgrades, settings, purchases owned) is stored on your device. If you are signed in to <b>Google Play Games</b>, a copy of your progress is also saved to your Play Games account so you can restore it on another device. We do not have our own server that receives it.</li>
-  <li>The App shows <b>rewarded video ads</b> that you choose to watch (Google AdMob). Ad partners collect device data such as the advertising ID and IP address.</li>
-  <li>The App uses <b>Google Firebase</b> (Analytics and Crashlytics) to count usage and fix crashes.</li>
-  <li>Optional in-app purchases are handled by <b>Google Play</b>. We never see your payment details.</li>
-  <li>In the EEA, the UK and Switzerland, we ask for your consent for personalised ads through Google's consent form, and you can change your choice at any time in <i>Settings → Privacy options</i>.</li>
+  <li>We have no accounts and no server of our own. We do not ask for your name, email, phone number, contacts, photos or precise location.</li>
+  <li>Your progress is stored on your device. Copies can also be kept in your own Google account: by Google Play Games cloud save and by Android backup.</li>
+  <li>If you use Google Play Games, your leaderboard results can be seen by other players.</li>
+  <li>The App shows <b>rewarded video ads</b> that you choose to watch (Google AdMob), and uses <b>Google Firebase</b> to count usage and fix crashes.</li>
+  <li>Optional purchases are handled by <b>Google Play</b>. We never see your payment details.</li>
+  <li>In the EEA, the UK and Switzerland we ask for your consent first. You can change it at any time in <i>Settings → Ad privacy</i>.</li>
 </ul>
 
-<h2>2. Data stored on your device</h2>
-<p>The App saves game progress and settings in the app's local storage on your device. This data never leaves your device through us. It is deleted when you use the in-game reset option, clear the app's data, or uninstall the App.</p>
+<h2>2. Data on your device and in your Google account</h2>
+<p><b>On the device.</b> Progress and settings are kept in the App's local storage. We do not receive them.</p>
+<p><b>Cloud save (Google Play Games).</b> When you are signed in to Google Play Games (sign-in can be automatic), the App saves a snapshot of your progress to your Play Games account: crystals, upgrades, records, achievements, quests, login rewards, sector map, daily challenge, daily ad limits, and owned skins and purchases. Device settings such as sound and vibration are not uploaded.</p>
+<p><b>World leaderboards (Google Play Games).</b> When you are signed in, the App submits your daily challenge score and endless mode time to Google Play Games leaderboards. Other players may see these results next to your Play Games name and picture, according to the visibility settings of your Play Games profile. Google handles your Play Games identity; we do not store your player ID, name or picture.</p>
+<p><b>Android backup.</b> If backup is turned on in your device settings, Android may keep a copy of the App's data in your Google account and restore it when you reinstall the App. We have no access to this copy.</p>
 
-<p><b>Cloud save (Google Play Games Saved Games).</b> When you are signed in to Google Play Games (sign-in happens automatically if you use Play Games), the App uploads a snapshot of your game progress — crystals, upgrades, records, achievements, owned cosmetics and purchases, daily challenge state — to your Play Games account. Device-only settings (sound, vibration, font, theme) are not uploaded. The App does not read or store your Play Games player ID or profile. You can delete this saved data in the Play Games app or Google account settings (<i>Play Games → Settings → Delete Play Games account &amp; data</i>).</p>
-
-<h2>3. Data collected by third-party services</h2>
+<h2>3. Data collected by Google services</h2>
 <table>
-  <tr><th>Service (provider)</th><th>Data</th><th>Purpose</th></tr>
-  <tr><td>Google AdMob / Google Mobile Ads SDK (Google LLC / Google Ireland Ltd.)</td>
-      <td>IP address (used to estimate approximate location), Android advertising ID and app set ID, interactions with ads (ad views, taps), diagnostic and performance data</td>
-      <td>Serving and measuring ads, ad personalisation (only with consent where required), fraud prevention, analytics</td></tr>
-  <tr><td>Google User Messaging Platform (Google)</td>
-      <td>Your consent choices and the device data needed to show the consent form</td>
-      <td>Recording your privacy choices for ads</td></tr>
-  <tr><td>Google Analytics for Firebase (Google)</td>
-      <td>App instance ID, advertising ID, masked IP address (coarse location), app lifecycle and in-game events (e.g. run started, screens viewed), in-app purchase events (product, price)</td>
-      <td>Understanding how the game is played and improving balance and features</td></tr>
-  <tr><td>Firebase Crashlytics (Google)</td>
-      <td>Crash stack traces, app state at crash time, device model and OS version, Crashlytics installation ID</td>
-      <td>Finding and fixing crashes</td></tr>
-  <tr><td>Google Play Games Services — Saved Games (Google)</td>
-      <td>Game progress snapshot; your Play Games player identity is handled by Google</td>
-      <td>Saving and restoring your progress across devices</td></tr>
-  <tr><td>Google Play Billing (Google)</td>
-      <td>Purchase records (product, time, purchase token). Payment details are processed by Google only.</td>
-      <td>Processing optional purchases such as "No Ads" and restoring them</td></tr>
+  <tr><th>Service (provider: Google)</th><th>Data</th><th>Purpose</th></tr>
+  <tr><td>Google AdMob</td><td>IP address (used to estimate approximate location), advertising ID, app set ID and other device identifiers, ad views and taps, diagnostic and performance data</td><td>Serving and measuring ads, personalisation (only with consent where required), fraud prevention, analytics. Google may share this data with advertising partners.</td></tr>
+  <tr><td>Google User Messaging Platform</td><td>Your consent choices and the device data needed to show the form</td><td>Recording your privacy choices</td></tr>
+  <tr><td>Google Analytics for Firebase</td><td>App instance ID, advertising ID, masked IP address (coarse location), app lifecycle, screens and in-game events (such as run started, result, upgrade, quest, login reward), purchase events (product, price)</td><td>Understanding how the game is played and improving it</td></tr>
+  <tr><td>Firebase Crashlytics</td><td>Crash and error reports, app state at that moment, device model and OS version, installation ID</td><td>Finding and fixing crashes</td></tr>
+  <tr><td>Google Play Games Services</td><td>Play Games identity (name, picture), progress snapshot, leaderboard results, SDK diagnostics</td><td>Sign-in, cloud save, leaderboards</td></tr>
+  <tr><td>Google Play Billing</td><td>Purchase records (product, time, purchase token). Only Google processes payment details.</td><td>Processing and restoring purchases</td></tr>
 </table>
-<p>All of these services send data over encrypted connections (TLS). Google's own use of data is described in its policies: <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>, <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+<p>These services send data over encrypted connections. More from Google: <a href="https://policies.google.com/privacy?hl=en">Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses data from apps that use its services</a>, <a href="https://firebase.google.com/support/privacy">Privacy in Firebase</a>.</p>
 
-<h2>4. Legal bases (EEA / UK users)</h2>
+<h2>4. Legal bases (EEA, UK, Switzerland)</h2>
 <ul>
-  <li><b>Consent</b> — personalised advertising and storing/accessing information on your device for ads, as collected through Google's consent form.</li>
-  <li><b>Legitimate interests</b> — non-personalised ads that fund the free game, crash reporting, aggregated usage analytics, and fraud prevention.</li>
-  <li><b>Contract</b> — processing in-app purchases you make.</li>
+  <li><b>Consent:</b> personalised ads, storing or reading identifiers on your device for ads, and usage analytics. Until you agree, Firebase Analytics runs without storing identifiers and sends only limited signals without them.</li>
+  <li><b>Legitimate interests:</b> crash reports, fraud prevention and non-personalised ads that fund the free game.</li>
+  <li><b>Contract:</b> processing the purchases you make, cloud save and leaderboards.</li>
 </ul>
 
-<h2>5. Your choices</h2>
+<h2>5. Your choices and deleting data</h2>
 <ul>
-  <li><b>Ad consent:</b> open <i>Settings → Privacy options</i> in the game to review or withdraw your consent at any time.</li>
-  <li><b>Advertising ID:</b> you can reset or delete it in Android settings (<i>Settings → Privacy → Ads</i>).</li>
-  <li><b>No ads:</b> rewarded ads are always optional — you can simply not watch them. The optional "No Ads" purchase removes them entirely.</li>
-  <li><b>Delete your data:</b> uninstall the App or clear its data to delete everything stored on your device. Because we do not have accounts, we cannot link analytics or crash data to you; if you still want us to request deletion of data associated with your device from Firebase, email us at vitalii0595@gmail.com.</li>
+  <li><b>Consent:</b> open <i>Settings → Ad privacy</i> in the game. The item appears in regions where consent is required.</li>
+  <li><b>Advertising ID:</b> you can reset or delete it in the Android privacy settings.</li>
+  <li><b>Ads:</b> watching is always optional. After the "No Ads" purchase no ads are shown, but the Google ads module still starts with the App and may process the data listed above.</li>
+  <li><b>Reset progress</b> (<i>Settings → Reset progress</i>) erases your progress on the device and overwrites the cloud save. Purchases, device settings and results already sent to leaderboards remain.</li>
+  <li><b>Uninstalling the App</b> removes the data on the device. Copies in your Google account remain until you delete them: cloud save and leaderboard results in the Google Play Games profile settings, the backup in your Google account backup settings.</li>
+  <li><b>Firebase data:</b> we cannot identify you by name in analytics or crash data. To request deletion, write to <a href="mailto:jard777.game@gmail.com">jard777.game@gmail.com</a> and we will help as far as the data can be matched to your device.</li>
 </ul>
 
 <h2>6. Retention</h2>
-<p>On-device data is kept until you delete it. Firebase Analytics data is kept for 14 months and Crashlytics crash reports for 90 days. Retention of ad data is governed by Google's policies.</p>
+<p>Data on your device and in your Google account is kept until you delete it. Firebase Analytics data is kept for 14 months and crash reports for 90 days. Google sets the retention of advertising, Play Games and purchase data in its own policies.</p>
 
 <h2>7. Children</h2>
-<p>The App is not directed at children under 13 (or the higher minimum age required in your country) and we do not knowingly collect personal data from them. If you believe a child has provided personal data, contact us and we will help remove it.</p>
+<p>The App is not directed at children under 13 (or the higher minimum age in your country) and we do not knowingly collect their personal data. If you believe a child has provided personal data, contact us and we will help remove it.</p>
 
 <h2>8. International transfers</h2>
 <p>Google may process data on servers outside your country, including in the United States, under its own safeguards such as Standard Contractual Clauses.</p>
 
 <h2>9. Your rights</h2>
-<p>Depending on where you live (for example under the GDPR or CCPA/CPRA), you may have the right to access, correct, delete or object to processing of your personal data, to withdraw consent, and to complain to your local data protection authority. We do not sell personal data for money. To exercise your rights, email vitalii0595@gmail.com.</p>
+<p>Depending on where you live (for example under the GDPR or CCPA/CPRA), you may have the right to access, correct, delete or object to the processing of your personal data, to withdraw consent, and to complain to your data protection authority. We do not sell personal data for money. To use your rights, write to <a href="mailto:jard777.game@gmail.com">jard777.game@gmail.com</a>.</p>
 
-<h2>10. Changes</h2>
-<p>We may update this policy when the App changes. The new version will be posted on this page with a new effective date.</p>
-
-<h2>11. Contact</h2>
-<p>Jard777 GAME · Ukraine · <a href="mailto:vitalii0595@gmail.com">vitalii0595@gmail.com</a></p>
+<h2>10. Changes and contact</h2>
+<p>When the App changes we may update this policy. The new version appears on this page with a new date. Contact: Jard777 GAME, Ukraine, <a href="mailto:jard777.game@gmail.com">jard777.game@gmail.com</a>.</p>
 </section>
 
 <hr>
 
 <section id="uk" lang="uk">
 <h1>Sparkhold — Політика конфіденційності</h1>
-<p class="muted">Дата набрання чинності: 16 грудня 2026 · Розробник: Jard777 GAME · Контакт: <a href="mailto:vitalii0595@gmail.com">vitalii0595@gmail.com</a></p>
-
-<p>Ця політика пояснює, які дані збирає мобільна гра <b>Sparkhold</b> (пакет Android <code>com.coreguard.game</code>, «Застосунок») і сторонні сервіси, якими вона користується, навіщо, і як ви можете цим керувати.</p>
+<p class="muted">Дата набрання чинності: 26 грудня 2026 · Розробник: Jard777 GAME · Контакт: <a href="mailto:jard777.game@gmail.com">jard777.game@gmail.com</a></p>
+<p>Ця політика пояснює, які дані збирають мобільна гра <b>Sparkhold</b> (пакет Android <code>com.coreguard.game</code>) і сервіси Google, якими вона користується, навіщо, хто їх отримує і як ви можете цим керувати. Розробник гри: Jard777 GAME («ми»).</p>
 
 <h2>1. Коротко</h2>
 <ul>
-  <li>У грі немає власних акаунтів (лише необов'язковий вхід у Google Play Games, який обробляє Google). Ми не просимо ім'я, пошту, телефон, контакти, фото чи точну геолокацію.</li>
-  <li>Прогрес (рекорди, кристали, покращення, налаштування, покупки) зберігається на вашому пристрої, а якщо ви увійшли в <b>Google Play Games</b> — ще й копія у вашому акаунті Play Games. Власного сервера у нас немає.</li>
-  <li>Гра показує <b>рекламу з винагородою</b>, яку ви вмикаєте самі (Google AdMob). Рекламні партнери збирають дані пристрою, як-от рекламний ідентифікатор та IP-адресу.</li>
-  <li>Гра використовує <b>Google Firebase</b> (Analytics і Crashlytics), щоб рахувати використання й виправляти збої.</li>
+  <li>У нас немає власних акаунтів і власного сервера. Ми не просимо ім'я, пошту, телефон, контакти, фото чи точну геолокацію.</li>
+  <li>Прогрес зберігається на вашому пристрої. Копії також можуть бути у вашому акаунті Google: хмарне збереження Google Play Ігор і резервна копія Android.</li>
+  <li>Якщо ви користуєтеся Google Play Іграми, ваші результати в таблицях рекордів можуть бачити інші гравці.</li>
+  <li>Гра показує <b>рекламу з винагородою</b>, яку ви вмикаєте самі (Google AdMob), і використовує <b>Google Firebase</b>, щоб рахувати використання й виправляти збої.</li>
   <li>Необов'язкові покупки обробляє <b>Google Play</b>. Ваших платіжних даних ми не бачимо.</li>
-  <li>У ЄЕЗ, Великій Британії та Швейцарії ми просимо згоду на персоналізовану рекламу через форму Google; змінити вибір можна будь-коли в <i>Налаштування → Конфіденційність</i>.</li>
+  <li>У ЄЕЗ, Великій Британії та Швейцарії ми спершу просимо згоду. Змінити її можна будь-коли: <i>Налаштування → Конфіденційність реклами</i>.</li>
 </ul>
 
-<h2>2. Дані на пристрої</h2>
-<p>Гра зберігає прогрес і налаштування в локальному сховищі застосунку. Ми їх не отримуємо. Вони видаляються, коли ви скидаєте прогрес у грі, очищаєте дані застосунку або видаляєте його.</p>
-<p><b>Хмарне збереження (Google Play Games).</b> Якщо ви увійшли в Google Play Games (вхід автоматичний), гра зберігає копію прогресу (кристали, покращення, рекорди, досягнення, куплене) у вашому акаунті Play Games, щоб відновити його на іншому пристрої. Налаштування пристрою (звук, вібрація, шрифт, тема) не завантажуються. Гра не читає і не зберігає ваш ID гравця. Видалити ці дані можна в налаштуваннях Play Games.</p>
+<h2>2. Дані на пристрої та у вашому акаунті Google</h2>
+<p><b>На пристрої.</b> Прогрес і налаштування зберігаються в локальному сховищі гри. Ми їх не отримуємо.</p>
+<p><b>Хмарне збереження (Google Play Ігри).</b> Якщо ви увійшли в Google Play Ігри (вхід може бути автоматичним), гра зберігає копію прогресу у вашому акаунті Play Ігор: кристали, покращення, рекорди, досягнення, завдання, нагороди за вхід, карту секторів, щоденний виклик, денні ліміти реклами, отримані скіни й покупки. Налаштування пристрою, як-от звук і вібрація, не завантажуються.</p>
+<p><b>Світові таблиці рекордів (Google Play Ігри).</b> Якщо ви увійшли, гра надсилає очки щоденного виклику й час у «Нескінченності» в таблиці рекордів Google Play Ігор. Інші гравці можуть бачити ці результати поруч із вашим іменем і зображенням відповідно до налаштувань видимості вашого профілю. Ваш профіль обробляє Google; ми не зберігаємо ваш ID гравця, ім'я чи зображення.</p>
+<p><b>Резервна копія Android.</b> Якщо в налаштуваннях пристрою ввімкнено резервне копіювання, Android може зберігати копію даних гри у вашому акаунті Google і відновлювати її після повторного встановлення. Ми не маємо доступу до цієї копії.</p>
 
-<h2>3. Дані, які збирають сторонні сервіси</h2>
+<h2>3. Дані, які збирають сервіси Google</h2>
 <table>
-  <tr><th>Сервіс</th><th>Дані</th><th>Мета</th></tr>
-  <tr><td>Google AdMob</td><td>IP-адреса (приблизне місцезнаходження), рекламний ID і app set ID, взаємодія з рекламою, діагностичні дані</td><td>Показ і вимірювання реклами, персоналізація (лише зі згодою, де вона потрібна), захист від шахрайства, аналітика</td></tr>
-  <tr><td>Google User Messaging Platform</td><td>Ваш вибір щодо згоди</td><td>Збереження налаштувань конфіденційності для реклами</td></tr>
-  <tr><td>Google Analytics for Firebase</td><td>ID екземпляра застосунку, рекламний ID, замаскована IP-адреса (грубе місцезнаходження), ігрові події, події покупок</td><td>Розуміння того, як грають, покращення балансу</td></tr>
-  <tr><td>Firebase Crashlytics</td><td>Звіти про збої, модель пристрою і версія ОС, ID інсталяції Crashlytics</td><td>Пошук і виправлення збоїв</td></tr>
-  <tr><td>Google Play Games (Saved Games)</td><td>Знімок прогресу гри</td><td>Збереження й відновлення прогресу на інших пристроях</td></tr>
-  <tr><td>Google Play Billing</td><td>Записи про покупки (товар, час, токен). Платіжні дані обробляє лише Google.</td><td>Обробка і відновлення покупок</td></tr>
+  <tr><th>Сервіс (надає Google)</th><th>Дані</th><th>Мета</th></tr>
+  <tr><td>Google AdMob</td><td>IP-адреса (приблизне місцезнаходження), рекламний ID, app set ID та інші ідентифікатори пристрою, перегляди й тапи по рекламі, діагностичні дані</td><td>Показ і вимірювання реклами, персоналізація (лише зі згодою, де вона потрібна), захист від шахрайства, аналітика. Google може передавати ці дані рекламним партнерам.</td></tr>
+  <tr><td>Google User Messaging Platform</td><td>Ваш вибір щодо згоди і дані пристрою, потрібні для показу форми</td><td>Збереження вашого вибору</td></tr>
+  <tr><td>Google Analytics for Firebase</td><td>ID екземпляра застосунку, рекламний ID, замаскована IP-адреса (грубе місцезнаходження), запуски, екрани й ігрові події (початок забігу, результат, покращення, завдання, нагорода за вхід), події покупок (товар, ціна)</td><td>Розуміння того, як грають, і покращення гри</td></tr>
+  <tr><td>Firebase Crashlytics</td><td>Звіти про збої й помилки, стан гри в цей момент, модель пристрою і версія ОС, ID інсталяції</td><td>Пошук і виправлення збоїв</td></tr>
+  <tr><td>Google Play Games Services</td><td>Профіль Play Ігор (ім'я, зображення), копія прогресу, результати в таблицях, діагностика SDK</td><td>Вхід, хмарне збереження, таблиці рекордів</td></tr>
+  <tr><td>Google Play Billing</td><td>Записи про покупки (товар, час, токен). Платіжні дані обробляє лише Google.</td><td>Обробка й відновлення покупок</td></tr>
 </table>
-<p>Усі сервіси передають дані зашифрованим з'єднанням (TLS). Детальніше: <a href="https://policies.google.com/privacy?hl=uk">Політика конфіденційності Google</a>, <a href="https://policies.google.com/technologies/partner-sites?hl=uk">Як Google використовує дані з застосунків партнерів</a>.</p>
+<p>Сервіси передають дані зашифрованим з'єднанням. Докладніше від Google: <a href="https://policies.google.com/privacy?hl=uk">Політика конфіденційності</a>, <a href="https://policies.google.com/technologies/partner-sites?hl=uk">Як Google використовує дані застосунків</a>, <a href="https://firebase.google.com/support/privacy">Конфіденційність у Firebase</a>.</p>
 
-<h2>4. Ваш вибір і права</h2>
+<h2>4. Правові підстави (ЄЕЗ, Велика Британія, Швейцарія)</h2>
 <ul>
-  <li>Згода на рекламу: <i>Налаштування → Конфіденційність</i> у грі.</li>
-  <li>Рекламний ID можна скинути або видалити в налаштуваннях Android.</li>
-  <li>Реклама завжди необов'язкова; покупка «Без реклами» прибирає її повністю.</li>
-  <li>Видалення даних: видаліть застосунок або очистіть його дані. Запити щодо даних у Firebase та інші права (доступ, виправлення, видалення, заперечення, відкликання згоди) — на vitalii0595@gmail.com. Ви також маєте право поскаржитися до органу із захисту даних.</li>
+  <li><b>Згода:</b> персоналізована реклама, збереження чи читання ідентифікаторів на пристрої для реклами, аналітика використання. Доки ви не погодилися, Firebase Analytics не зберігає ідентифікаторів і надсилає лише обмежені сигнали без них.</li>
+  <li><b>Законний інтерес:</b> звіти про збої, захист від шахрайства і неперсоналізована реклама, завдяки якій гра безкоштовна.</li>
+  <li><b>Договір:</b> обробка ваших покупок, хмарне збереження і таблиці рекордів.</li>
 </ul>
 
-<h2>5. Діти</h2>
-<p>Гра не призначена для дітей до 13 років (або старшого віку, встановленого у вашій країні), і ми свідомо не збираємо їхніх персональних даних.</p>
+<h2>5. Ваш вибір і видалення даних</h2>
+<ul>
+  <li><b>Згода:</b> <i>Налаштування → Конфіденційність реклами</i> у грі. Пункт з'являється там, де згода потрібна.</li>
+  <li><b>Рекламний ідентифікатор</b> можна скинути або видалити в налаштуваннях конфіденційності Android.</li>
+  <li><b>Реклама:</b> перегляд завжди необов'язковий. Після покупки «Без реклами» вона не показується, але рекламний модуль Google усе одно запускається разом із грою і може обробляти дані, вказані вище.</li>
+  <li><b>Скидання прогресу</b> (<i>Налаштування → Скинути прогрес</i>) стирає прогрес на пристрої та перезаписує хмарне збереження. Покупки, налаштування пристрою і вже надіслані в таблиці результати лишаються.</li>
+  <li><b>Видалення гри</b> прибирає дані з пристрою. Копії у вашому акаунті Google лишаються, доки ви їх не видалите: хмарне збереження і рекорди в налаштуваннях профілю Google Play Ігор, резервну копію в налаштуваннях резервного копіювання акаунта Google.</li>
+  <li><b>Дані Firebase:</b> ми не можемо впізнати вас за іменем в аналітиці чи звітах про збої. Щоб попросити видалення, напишіть на <a href="mailto:jard777.game@gmail.com">jard777.game@gmail.com</a>: ми допоможемо, наскільки дані можна зіставити з вашим пристроєм.</li>
+</ul>
 
-<h2>6. Зміни і контакт</h2>
-<p>Оновлену політику буде опубліковано на цій сторінці з новою датою. Контакт: Jard777 GAME, Україна, <a href="mailto:vitalii0595@gmail.com">vitalii0595@gmail.com</a>.</p>
+<h2>6. Строки зберігання</h2>
+<p>Дані на пристрої та у вашому акаунті Google зберігаються, доки ви їх не видалите. Дані Firebase Analytics зберігаються 14 місяців, звіти про збої 90 днів. Строки для даних реклами, Play Ігор і покупок визначає Google у своїх політиках.</p>
+
+<h2>7. Діти</h2>
+<p>Гра не призначена для дітей до 13 років (або старшого віку, встановленого у вашій країні), і ми свідомо не збираємо їхніх персональних даних. Якщо ви вважаєте, що дитина надала такі дані, напишіть нам, і ми допоможемо їх видалити.</p>
+
+<h2>8. Передавання за кордон</h2>
+<p>Google може обробляти дані на серверах за межами вашої країни, зокрема у США, із власними гарантіями захисту, як-от стандартні договірні положення.</p>
+
+<h2>9. Ваші права</h2>
+<p>Залежно від місця проживання (наприклад, за GDPR або CCPA/CPRA) ви можете мати право на доступ до своїх даних, їх виправлення, видалення, заперечення проти обробки, відкликання згоди і скаргу до органу із захисту даних. Ми не продаємо персональні дані за гроші. Щоб скористатися правами, пишіть на <a href="mailto:jard777.game@gmail.com">jard777.game@gmail.com</a>.</p>
+
+<h2>10. Зміни і контакт</h2>
+<p>Коли гра змінюється, ми можемо оновити цю політику. Нова версія з'явиться на цій сторінці з новою датою. Контакт: Jard777 GAME, Україна, <a href="mailto:jard777.game@gmail.com">jard777.game@gmail.com</a>.</p>
+</section>
+
+<hr>
+
+<section id="es" lang="es">
+<h1>Sparkhold — Política de privacidad</h1>
+<p class="muted">Fecha de entrada en vigor: 26 de diciembre de 2026 · Desarrollador: Jard777 GAME · Contacto: <a href="mailto:jard777.game@gmail.com">jard777.game@gmail.com</a></p>
+<p>Esta política explica qué datos recogen el juego móvil <b>Sparkhold</b> (paquete de Android <code>com.coreguard.game</code>, «la App») y los servicios de Google que utiliza, para qué, quién los recibe y qué opciones tienes. La App es un desarrollo de Jard777 GAME («nosotros»).</p>
+
+<h2>1. Resumen</h2>
+<ul>
+  <li>No tenemos cuentas ni servidor propios. No pedimos tu nombre, correo, teléfono, contactos, fotos ni ubicación precisa.</li>
+  <li>Tu progreso se guarda en el dispositivo. También puede haber copias en tu propia cuenta de Google: el guardado en la nube de Google Play Juegos y la copia de seguridad de Android.</li>
+  <li>Si usas Google Play Juegos, otros jugadores pueden ver tus resultados en las clasificaciones.</li>
+  <li>La App muestra <b>anuncios con recompensa</b> que tú decides ver (Google AdMob) y usa <b>Google Firebase</b> para medir el uso y corregir fallos.</li>
+  <li>Las compras opcionales las gestiona <b>Google Play</b>. Nunca vemos tus datos de pago.</li>
+  <li>En el EEE, el Reino Unido y Suiza pedimos antes tu consentimiento. Puedes cambiarlo cuando quieras en <i>Ajustes → Privacidad de anuncios</i>.</li>
+</ul>
+
+<h2>2. Datos en tu dispositivo y en tu cuenta de Google</h2>
+<p><b>En el dispositivo.</b> El progreso y los ajustes se guardan en el almacenamiento local de la App. Nosotros no los recibimos.</p>
+<p><b>Guardado en la nube (Google Play Juegos).</b> Si has iniciado sesión en Google Play Juegos (puede ser automático), la App guarda una copia de tu progreso en tu cuenta de Play Juegos: cristales, mejoras, récords, logros, misiones, recompensas por entrar, mapa de sectores, reto diario, límites diarios de anuncios, skins y compras. Los ajustes del dispositivo, como el sonido y la vibración, no se suben.</p>
+<p><b>Clasificaciones mundiales (Google Play Juegos).</b> Si has iniciado sesión, la App envía tu puntuación del reto diario y tu tiempo en el modo infinito a las clasificaciones de Google Play Juegos. Otros jugadores pueden ver estos resultados junto a tu nombre e imagen, según la visibilidad de tu perfil. Google gestiona tu identidad de Play Juegos; nosotros no guardamos tu ID de jugador, nombre ni imagen.</p>
+<p><b>Copia de seguridad de Android.</b> Si está activada en los ajustes del dispositivo, Android puede guardar una copia de los datos de la App en tu cuenta de Google y restaurarla al reinstalar. No tenemos acceso a esa copia.</p>
+
+<h2>3. Datos que recogen los servicios de Google</h2>
+<table>
+  <tr><th>Servicio (proveedor: Google)</th><th>Datos</th><th>Finalidad</th></tr>
+  <tr><td>Google AdMob</td><td>Dirección IP (ubicación aproximada), ID de publicidad, app set ID y otros identificadores del dispositivo, visualizaciones y toques en anuncios, datos de diagnóstico</td><td>Mostrar y medir anuncios, personalización (solo con consentimiento donde se exija), prevención del fraude, analítica. Google puede compartir estos datos con socios publicitarios.</td></tr>
+  <tr><td>Google User Messaging Platform</td><td>Tus decisiones de consentimiento y los datos del dispositivo necesarios para mostrar el formulario</td><td>Registrar tus decisiones</td></tr>
+  <tr><td>Google Analytics for Firebase</td><td>ID de instancia de la App, ID de publicidad, dirección IP enmascarada (ubicación aproximada), inicios, pantallas y eventos del juego (inicio de partida, resultado, mejora, misión, recompensa por entrar), eventos de compra (producto, precio)</td><td>Entender cómo se juega y mejorar el juego</td></tr>
+  <tr><td>Firebase Crashlytics</td><td>Informes de fallos y errores, estado de la App en ese momento, modelo del dispositivo y versión del sistema, ID de instalación</td><td>Encontrar y corregir fallos</td></tr>
+  <tr><td>Google Play Games Services</td><td>Identidad de Play Juegos (nombre, imagen), copia del progreso, resultados de clasificaciones, diagnósticos del SDK</td><td>Inicio de sesión, guardado en la nube, clasificaciones</td></tr>
+  <tr><td>Google Play Billing</td><td>Registros de compra (producto, hora, token). Solo Google trata los datos de pago.</td><td>Gestionar y restaurar compras</td></tr>
+</table>
+<p>Estos servicios envían los datos por conexiones cifradas. Más información de Google: <a href="https://policies.google.com/privacy?hl=es">Política de privacidad</a>, <a href="https://policies.google.com/technologies/partner-sites?hl=es">Cómo usa Google los datos de las apps</a>, <a href="https://firebase.google.com/support/privacy">Privacidad en Firebase</a>.</p>
+
+<h2>4. Bases jurídicas (EEE, Reino Unido, Suiza)</h2>
+<ul>
+  <li><b>Consentimiento:</b> anuncios personalizados, guardar o leer identificadores en el dispositivo para anuncios y analítica de uso. Hasta que aceptes, Firebase Analytics no guarda identificadores y solo envía señales limitadas sin ellos.</li>
+  <li><b>Interés legítimo:</b> informes de fallos, prevención del fraude y anuncios no personalizados que financian el juego gratuito.</li>
+  <li><b>Contrato:</b> gestión de tus compras, guardado en la nube y clasificaciones.</li>
+</ul>
+
+<h2>5. Tus opciones y eliminación de datos</h2>
+<ul>
+  <li><b>Consentimiento:</b> <i>Ajustes → Privacidad de anuncios</i> en el juego. Aparece en las regiones donde se exige consentimiento.</li>
+  <li><b>ID de publicidad:</b> puedes restablecerlo o eliminarlo en los ajustes de privacidad de Android.</li>
+  <li><b>Anuncios:</b> verlos es siempre opcional. Tras la compra «Sin anuncios» no se muestran, pero el módulo de anuncios de Google se inicia igualmente con la App y puede tratar los datos indicados arriba.</li>
+  <li><b>Reiniciar progreso</b> (<i>Ajustes → Reiniciar progreso</i>) borra el progreso del dispositivo y sobrescribe el guardado en la nube. Se conservan las compras, los ajustes del dispositivo y los resultados ya enviados a las clasificaciones.</li>
+  <li><b>Desinstalar la App</b> elimina los datos del dispositivo. Las copias de tu cuenta de Google permanecen hasta que las borres: el guardado y las clasificaciones en los ajustes del perfil de Google Play Juegos, y la copia de seguridad en los ajustes de copias de tu cuenta de Google.</li>
+  <li><b>Datos de Firebase:</b> no podemos identificarte por tu nombre en la analítica ni en los informes de fallos. Para pedir su eliminación, escribe a <a href="mailto:jard777.game@gmail.com">jard777.game@gmail.com</a> y te ayudaremos en la medida en que los datos puedan asociarse a tu dispositivo.</li>
+</ul>
+
+<h2>6. Conservación</h2>
+<p>Los datos del dispositivo y de tu cuenta de Google se conservan hasta que los elimines. Los de Firebase Analytics se conservan 14 meses y los informes de fallos, 90 días. Google fija en sus políticas la conservación de los datos de publicidad, Play Juegos y compras.</p>
+
+<h2>7. Menores</h2>
+<p>La App no está dirigida a menores de 13 años (o de la edad mínima superior de tu país) y no recogemos sus datos personales de forma consciente. Si crees que un menor ha facilitado datos personales, escríbenos y te ayudaremos a eliminarlos.</p>
+
+<h2>8. Transferencias internacionales</h2>
+<p>Google puede tratar datos en servidores fuera de tu país, incluido Estados Unidos, con sus propias garantías, como las cláusulas contractuales tipo.</p>
+
+<h2>9. Tus derechos</h2>
+<p>Según donde vivas (por ejemplo, con el RGPD o la CCPA/CPRA), puedes tener derecho a acceder a tus datos personales, corregirlos, eliminarlos u oponerte a su tratamiento, a retirar el consentimiento y a reclamar ante tu autoridad de protección de datos. No vendemos datos personales por dinero. Para ejercer tus derechos, escribe a <a href="mailto:jard777.game@gmail.com">jard777.game@gmail.com</a>.</p>
+
+<h2>10. Cambios y contacto</h2>
+<p>Podemos actualizar esta política cuando cambie la App. La nueva versión aparecerá en esta página con una nueva fecha. Contacto: Jard777 GAME, Ucrania, <a href="mailto:jard777.game@gmail.com">jard777.game@gmail.com</a>.</p>
+</section>
+
+<hr>
+
+<section id="pt" lang="pt-BR">
+<h1>Sparkhold — Política de Privacidade</h1>
+<p class="muted">Data de vigência: 26 de dezembro de 2026 · Desenvolvedor: Jard777 GAME · Contato: <a href="mailto:jard777.game@gmail.com">jard777.game@gmail.com</a></p>
+<p>Esta política explica quais dados o jogo <b>Sparkhold</b> (pacote Android <code>com.coreguard.game</code>, "o App") e os serviços do Google que ele usa coletam, por quê, quem os recebe e quais são as suas opções. O App é desenvolvido por Jard777 GAME ("nós").</p>
+
+<h2>1. Resumo</h2>
+<ul>
+  <li>Não temos contas nem servidor próprios. Não pedimos seu nome, e-mail, telefone, contatos, fotos ou localização precisa.</li>
+  <li>Seu progresso fica no dispositivo. Também pode haver cópias na sua própria conta do Google: o salvamento na nuvem do Google Play Games e o backup do Android.</li>
+  <li>Se você usa o Google Play Games, outros jogadores podem ver seus resultados nos placares.</li>
+  <li>O App mostra <b>anúncios premiados</b> que você escolhe assistir (Google AdMob) e usa o <b>Google Firebase</b> para medir o uso e corrigir falhas.</li>
+  <li>As compras opcionais são processadas pelo <b>Google Play</b>. Nunca vemos seus dados de pagamento.</li>
+  <li>No EEE, no Reino Unido e na Suíça, pedimos antes o seu consentimento. Você pode mudá-lo quando quiser em <i>Configurações → Privacidade de anúncios</i>.</li>
+</ul>
+
+<h2>2. Dados no dispositivo e na sua conta do Google</h2>
+<p><b>No dispositivo.</b> O progresso e as configurações ficam no armazenamento local do App. Nós não os recebemos.</p>
+<p><b>Salvamento na nuvem (Google Play Games).</b> Quando você está conectado ao Google Play Games (a conexão pode ser automática), o App salva uma cópia do seu progresso na sua conta do Play Games: cristais, melhorias, recordes, conquistas, missões, recompensas por entrar, mapa de setores, desafio diário, limites diários de anúncios, skins e compras. As configurações do dispositivo, como som e vibração, não são enviadas.</p>
+<p><b>Placares mundiais (Google Play Games).</b> Quando você está conectado, o App envia sua pontuação do desafio diário e seu tempo no modo infinito aos placares do Google Play Games. Outros jogadores podem ver esses resultados ao lado do seu nome e imagem, conforme a visibilidade do seu perfil. O Google cuida da sua identidade no Play Games; nós não guardamos seu ID de jogador, nome ou imagem.</p>
+<p><b>Backup do Android.</b> Se o backup estiver ativado no dispositivo, o Android pode guardar uma cópia dos dados do App na sua conta do Google e restaurá-la quando você reinstalar. Não temos acesso a essa cópia.</p>
+
+<h2>3. Dados coletados pelos serviços do Google</h2>
+<table>
+  <tr><th>Serviço (fornecedor: Google)</th><th>Dados</th><th>Finalidade</th></tr>
+  <tr><td>Google AdMob</td><td>Endereço IP (localização aproximada), ID de publicidade, app set ID e outros identificadores do dispositivo, visualizações e toques em anúncios, dados de diagnóstico</td><td>Exibir e medir anúncios, personalização (só com consentimento onde exigido), prevenção de fraudes, análise. O Google pode compartilhar esses dados com parceiros de publicidade.</td></tr>
+  <tr><td>Google User Messaging Platform</td><td>Suas escolhas de consentimento e os dados do dispositivo necessários para mostrar o formulário</td><td>Registrar suas escolhas</td></tr>
+  <tr><td>Google Analytics for Firebase</td><td>ID da instância do App, ID de publicidade, endereço IP mascarado (localização aproximada), inícios, telas e eventos do jogo (início de partida, resultado, melhoria, missão, recompensa por entrar), eventos de compra (produto, preço)</td><td>Entender como o jogo é jogado e melhorá-lo</td></tr>
+  <tr><td>Firebase Crashlytics</td><td>Relatórios de falhas e erros, estado do App naquele momento, modelo do dispositivo e versão do sistema, ID de instalação</td><td>Encontrar e corrigir falhas</td></tr>
+  <tr><td>Google Play Games Services</td><td>Identidade do Play Games (nome, imagem), cópia do progresso, resultados dos placares, diagnósticos do SDK</td><td>Conexão, salvamento na nuvem, placares</td></tr>
+  <tr><td>Google Play Billing</td><td>Registros de compra (produto, hora, token). Só o Google trata os dados de pagamento.</td><td>Processar e restaurar compras</td></tr>
+</table>
+<p>Esses serviços enviam dados por conexões criptografadas. Mais informações do Google: <a href="https://policies.google.com/privacy?hl=pt-BR">Política de Privacidade</a>, <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR">Como o Google usa dados de apps</a>, <a href="https://firebase.google.com/support/privacy">Privacidade no Firebase</a>.</p>
+
+<h2>4. Bases legais (EEE, Reino Unido, Suíça)</h2>
+<ul>
+  <li><b>Consentimento:</b> anúncios personalizados, guardar ou ler identificadores no dispositivo para anúncios e análise de uso. Até você aceitar, o Firebase Analytics não guarda identificadores e envia apenas sinais limitados sem eles.</li>
+  <li><b>Interesse legítimo:</b> relatórios de falhas, prevenção de fraudes e anúncios não personalizados que financiam o jogo gratuito.</li>
+  <li><b>Contrato:</b> processamento das suas compras, salvamento na nuvem e placares.</li>
+</ul>
+
+<h2>5. Suas opções e exclusão de dados</h2>
+<ul>
+  <li><b>Consentimento:</b> <i>Configurações → Privacidade de anúncios</i> no jogo. O item aparece nas regiões em que o consentimento é exigido.</li>
+  <li><b>ID de publicidade:</b> você pode redefini-lo ou excluí-lo nas configurações de privacidade do Android.</li>
+  <li><b>Anúncios:</b> assistir é sempre opcional. Depois da compra "Sem anúncios" eles não aparecem, mas o módulo de anúncios do Google ainda é iniciado com o App e pode tratar os dados listados acima.</li>
+  <li><b>Redefinir progresso</b> (<i>Configurações → Redefinir progresso</i>) apaga o progresso do dispositivo e sobrescreve o salvamento na nuvem. Compras, configurações do dispositivo e resultados já enviados aos placares permanecem.</li>
+  <li><b>Desinstalar o App</b> remove os dados do dispositivo. As cópias na sua conta do Google permanecem até você excluí-las: o salvamento e os placares nas configurações do perfil do Google Play Games, e o backup nas configurações de backup da sua conta do Google.</li>
+  <li><b>Dados do Firebase:</b> não conseguimos identificar você pelo nome nas análises ou nos relatórios de falhas. Para pedir a exclusão, escreva para <a href="mailto:jard777.game@gmail.com">jard777.game@gmail.com</a> e ajudaremos na medida em que os dados possam ser associados ao seu dispositivo.</li>
+</ul>
+
+<h2>6. Retenção</h2>
+<p>Os dados no dispositivo e na sua conta do Google são mantidos até você excluí-los. Os dados do Firebase Analytics são mantidos por 14 meses e os relatórios de falhas, por 90 dias. O Google define em suas políticas a retenção dos dados de anúncios, do Play Games e de compras.</p>
+
+<h2>7. Crianças</h2>
+<p>O App não é direcionado a menores de 13 anos (ou da idade mínima maior do seu país) e não coletamos seus dados pessoais de forma consciente. Se você acredita que uma criança forneceu dados pessoais, fale conosco e ajudaremos a removê-los.</p>
+
+<h2>8. Transferências internacionais</h2>
+<p>O Google pode tratar dados em servidores fora do seu país, inclusive nos Estados Unidos, com suas próprias garantias, como cláusulas contratuais padrão.</p>
+
+<h2>9. Seus direitos</h2>
+<p>Dependendo de onde você mora (por exemplo, pela LGPD, GDPR ou CCPA/CPRA), você pode ter o direito de acessar, corrigir, excluir ou se opor ao tratamento dos seus dados pessoais, de retirar o consentimento e de reclamar à autoridade de proteção de dados. Não vendemos dados pessoais por dinheiro. Para exercer seus direitos, escreva para <a href="mailto:jard777.game@gmail.com">jard777.game@gmail.com</a>.</p>
+
+<h2>10. Alterações e contato</h2>
+<p>Podemos atualizar esta política quando o App mudar. A nova versão aparecerá nesta página com uma nova data. Contato: Jard777 GAME, Ucrânia, <a href="mailto:jard777.game@gmail.com">jard777.game@gmail.com</a>.</p>
 </section>
 </body>
 </html>
